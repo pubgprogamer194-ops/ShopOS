@@ -1,0 +1,38 @@
+name: shopos
+description: "ShopOS — native shopkeeper point-of-sale, stock, CCTV and team chat for Android, iOS and Windows."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.6
+  path_provider: ^2.1.6
+  intl: ^0.20.3
+  mobile_scanner: ^7.5.0
+  camera: ^0.12.2
+  camera_windows: ^0.3.1
+  record: ^7.2.0
+  just_audio: ^0.10.6
+  video_player: ^2.14.1
+  image_picker: ^1.2.4
+  supabase_flutter: ^2.18.3
+  crypto: ^3.0.8
+  google_fonts: ^9.0.0
+  image: ^4.13.1
+  zxing_lib: ^1.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
