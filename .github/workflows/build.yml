@@ -65,8 +65,9 @@ jobs:
       - run: flutter pub get
       - name: Generate launcher icons
         run: |
-          python3 -m pip install --quiet pillow
-          python3 tools/gen_icons.py
+          python3 -m venv .icons-venv
+          .icons-venv/bin/python -m pip install --quiet pillow
+          .icons-venv/bin/python tools/gen_icons.py
       - name: Build iOS app without code signing
         run: |
           flutter build ios --release --no-codesign \
